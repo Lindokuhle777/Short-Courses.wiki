@@ -1,0 +1,1 @@
+At the start of the development we chose to go with REST architecture. The website requirements were 100% defined. The link to the architecture design is https://www.edrawmax.com/online/share.html?code=c3753a22b80511eca1fa0a54be41f961.  

@@ -1,0 +1,1 @@
+The development method we chose to use is scrum. It allows us to interact as a team and also to communicate with the customer. The client can share experiences with the team.  This approach reduces the risk of losing time and money, and increases the team’s ability to solve complex problems. The software that we use is Taiga, it helped us to do the backlog and the sprints.

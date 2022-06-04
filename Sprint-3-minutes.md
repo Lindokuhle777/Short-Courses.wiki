@@ -9,10 +9,10 @@ Sprint Planning
 **Group name** : 
 sdren Retupmoc
 
-**Venue **: 
+**Venue**: 
 microsoft meetings
 
-**Date** :
+**Date** : 07/05/022
 **Time** : 19:00
 
 **Present :**

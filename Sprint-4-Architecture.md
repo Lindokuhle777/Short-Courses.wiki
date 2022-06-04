@@ -10,6 +10,9 @@ We represent it in UML using class diagrams and state diagrams
 
 **Class Diagram**: Static view of the classes/objects in a system
 
+<img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Class2_Diagram.jpg">
+
+
 **State Diagram/statechart diagrams**: give a dynamic view of objects Define states for each
 object and how objects transition between states Models and object’s lifetime from creation to
 termination

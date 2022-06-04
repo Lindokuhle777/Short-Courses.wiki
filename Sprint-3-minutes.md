@@ -1,1 +1,1 @@
-<img src=https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Wits-logo-colour-left-600x300.png">
+![](https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Wits-logo-colour-left-600x300.png)

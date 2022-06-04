@@ -16,6 +16,10 @@ Sprint 2 Diagrams
 
 <img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/sequence%20Diagram2.jpg">
 
+<img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/state%20Diagram.jpg">
+
+
+
 
 
 

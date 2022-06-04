@@ -1,23 +1,37 @@
 ![](https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Wits-logo-colour-left-600x300.png)
 
-****Software Design Project : Short Course system
-**Meeting Title** : Sprint Planning
-**Group name** : sdren Retupmoc
-**Venue **: microsoft meetings
+****Software Design Project : 
+Short Course system
+**Meeting Title** : 
+Sprint Planning
+**Group name** : 
+sdren Retupmoc
+**Venue **: 
+microsoft meetings
 **Date** :
 **Time** : 19:00
 **Present :**
+
 .Khotsofalang Tsunyane
+
 .Lindokuhle Mabena
+
 .Mosis Mdlalose
+
 .Bonginkosi Mnguni
+
 .Nk.Given Mathebula
+
 osinathi Chuma
+
 .Karabo Maila
+
 .Mandilakhe Deyi
+
 .Faith Moraka Moruti
 
 **Engagements:**
+
 We opened the meeting by discussing what we did well for sprint 2 and what we have to do for
 the sprint to improve. Here are a few points worth mentioning.
 .We need to fix bugs in the code
@@ -35,5 +49,6 @@ React testing library and cypress are useful for this sprint. We revisited the r
 that we are not missing anything that is needed for sprint 3. We assigned the work among
 ourselves and set a date when everyone completed their task.
 **Conclusion:**
+
 Everyone have to work smart and makes sure that they completed their assigned task at least 3
 days before the marking of sprint 

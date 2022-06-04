@@ -5,9 +5,13 @@
 Software Design Project:
  Short Course system 
 Meeting Title: Sprint Planning
-Group name: sdren Retupmoc 
+
+Group name: sdren Retupmoc
+ 
 Venue: microsoft meetings
+
 Date:  23/05/2022
+
 Time : 19:00 
 
 

@@ -57,6 +57,7 @@ We revisited the rubric to make sure
 that we are not missing anything that is needed for sprint 3. 
 We assigned the work among
 ourselves and set a date when everyone completed their task.
+
 **Conclusion:**
 
 Everyone have to work smart and makes sure that they completed their assigned task at least 3

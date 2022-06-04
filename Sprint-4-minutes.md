@@ -1,4 +1,5 @@
 
+![](https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Wits-logo-colour-left-600x300.png)
 Software Design Project: Short Course system 
 Meeting Title: Sprint Planning
 Group name: sdren Retupmoc 

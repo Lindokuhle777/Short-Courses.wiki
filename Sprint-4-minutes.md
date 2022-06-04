@@ -1,18 +1,18 @@
-****
+
 ![](https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Wits-logo-colour-left-600x300.png)
 
 
-Software Design Project:
+**Software Design Project**:
  Short Course system 
-Meeting Title: Sprint Planning
+**Meeting Title**: Sprint Planning
 
-Group name: sdren Retupmoc
+**Group name**: sdren Retupmoc
  
-Venue: microsoft meetings
+**Venue**: microsoft meetings
 
-Date:  23/05/2022
+**Date**:  23/05/2022
 
-Time : 19:00 
+**Time** : 19:00 
 
 
 **Present**
@@ -38,7 +38,7 @@ osinathi Chuma
 Missing Members:
 none
 
-Engagements:
+**Engagements:**
 
 We opened the meeting by discussing what we did well for sprint 2 and what we have to do for our last sprint to maintain the grades we got for our sprint 3 . Here are a few points worth mentioning.
 .We are very close to the end goal for the project, It's mainly just small fixes and improvements that need to be made.
@@ -49,7 +49,7 @@ We opened the meeting by discussing what we did well for sprint 2 and what we ha
 
 .We had some bugs in our home page so we have to fix that as soon as possible
 
-Conclusion:
+**Conclusion:**
 
 We were just working on the final touches of the project and trying to be consistent with the work that we have been doing.
 

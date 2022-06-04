@@ -33,5 +33,6 @@ We opened the meeting by discussing what we did well for sprint 2 and what we ha
 .We had some bugs in our home page so we have to fix that as soon as possible
 
 Conclusion:
+
 We were just working on the final touches of the project and trying to be consistent with the work that we have been doing.
 

@@ -3,25 +3,36 @@
 
 
 **Software Design Project**:
- Short Course system 
+ Short Course system
+
 **Meeting Title**: Sprint Planning
 
 **Group name**: sdren Retupmoc
+
 **Venue**: microsoft meetings
+
 **Date**:  23/05/2022
+
 **Time** : 19:00 
 
 
 **Present**
-.Khotsofalang Tsunyane 
+.Khotsofalang Tsunyane  
+
 .Lindokuhle Mabena 
+
 .Mosis Mdlalose 
+
 .Bonginkosi Mnguni 
+
 .Nk.Given Mathebula
+
 .osinathi Chuma
+
 .Karabo Maila 
 
 .Mandilakhe Deyi 
+
 .Faith Moraka Moruti
 
 Missing Members:

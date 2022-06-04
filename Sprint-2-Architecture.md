@@ -18,6 +18,8 @@ Sprint 2 Diagrams
 
 <img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/state%20Diagram.jpg">
 
+<img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Use%20Case%20Diagram2.jpg">
+
 
 
 

@@ -1,3 +1,6 @@
 Sprint 2 Diagrams 
 
 <img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Class2_Diagram.jpg">
+
+<img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Activity%20Diagram.jpg">
+

@@ -109,3 +109,5 @@ We will add the majority of user stories from last semester to our backlog (assu
 We moved the View All user story from the backlog to our user stories this Sprint.
 We added to our backlog a user to be able to comment on the course and rate it
 
+<img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Sprint%203%20review.jpg">
+

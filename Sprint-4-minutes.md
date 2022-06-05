@@ -102,6 +102,7 @@ We've become much better and quicker at solving problems and using javascript , 
 Unfortunately with how much other work we've had to do this week we haven't been able to do much testing and get our testing coverage to 80%. We likely won't be able to get 80% coverage before Sprint 4 closes and will need to finish it off during the week period before the final marking starts.
 
 **SPRINT REVIEW**
+
 **Software Design Project**:
  Short Course system
 
@@ -138,9 +139,6 @@ Unfortunately with how much other work we've had to do this week we haven't been
 Missing Members:
 none
 
-Date: 
-Time:
-Attendees:
 
 Meeting objective
 Main meeting to showcase the sprint.

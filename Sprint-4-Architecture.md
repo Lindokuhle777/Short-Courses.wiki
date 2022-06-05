@@ -43,7 +43,7 @@ Here we represent it in UML using deployment diagrams
 
 
 
-
+<img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Sprint4%20Deployment%20Diagram.jpg">
 
 
 

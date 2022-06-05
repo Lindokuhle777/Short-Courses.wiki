@@ -16,6 +16,7 @@ We represent it in UML using class diagrams and state diagrams
 **State Diagram/statechart diagrams**: give a dynamic view of objects Define states for each
 object and how objects transition between states Models and object’s lifetime from creation to
 termination
+
 <img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Sprint%204%20state1.1%20Diagram.jpg">
 <img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Sprint4%20state%20Diagram1.jpg">
 

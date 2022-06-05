@@ -152,7 +152,7 @@ Allow feedback and comments  from clients.(10 min)
 
 Discuss what will happen in the next sprints.(5 min)
 
-Notes
+**Engagements**
 Given: Showcases the work done on the sprint. Highlights the things that the dev team has accomplished well and those that still need to be polished.
 
 Clients commends the team’s hard work and provides feedback on the work that has been accomplished in this sprint. They are happy with the work but pointed out a few things that could be improved, like minimizing the number of clicks to for accomplishing basic functionalities for users

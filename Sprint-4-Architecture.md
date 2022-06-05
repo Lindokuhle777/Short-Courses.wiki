@@ -32,6 +32,7 @@ Focuses on the runtime behaviour of the system
 Represented in UML using activity diagrams and sequence diagrams
 
 **1.3.1 Activity Diagram:** show the workflow of a system
+
 <img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Sprint4%20activity1%20Diagram.jpg">
 
 **1.3.2 Sequence Diagram:** show how components/objects in a system interact over time

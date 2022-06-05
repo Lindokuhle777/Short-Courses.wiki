@@ -58,7 +58,7 @@ We were just working on the final touches of the project and trying to be consis
 **Software Design Project**:
  Short Course system
 
-**Meeting Title**: Sprint Planning
+**Meeting Title**: Sprint Retrospective
 
 **Group name**: sdren Retupmoc
 

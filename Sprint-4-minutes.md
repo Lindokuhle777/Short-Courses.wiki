@@ -231,9 +231,6 @@ Documents to be included in the meeting report
 
 **Venue**: microsoft meetings
 
-**Date**:  25/05/2022
-
-**Time** : 14h30
 
 
 **Present**
@@ -254,6 +251,97 @@ Documents to be included in the meeting report
 .Mandilakhe Deyi 
 
 .Faith Moraka Moruti
+
+**24/05/2022**
+
+Given NG Mathebula:
+
+Changing the app primary colour to the Wits health sciences teal and making an early release of the Learning Hub. 
+
+Lindokuhle Mabena:
+
+Adding the class components title to the studio and changing the primary colour to match the new design. 
+
+Mandilake Deyi
+Continuing with testing and error fixing.
+
+**25/05/2022**
+
+Given NG Mathebula:
+Connecting Learning Hub with the Google Firebase firestore for it to be dynamic and handle all courses. Writing some tests and continuing with redesigning and styling the app.
+
+Lindokuhle Mabena:
+
+Redesigning the first panel of creating courses.
+   
+
+**26/05/2022**
+
+Given NG Mathebula:
+
+Writing tests for the Course UI cards.  
+
+Lindokuhle Mabena
+No update for the day.
+
+**27/05/2022**
+
+Given NG Mathebula:
+Implementing the notes tab under the user portfolio and writing the test for this feature. Designing new note cards to be used for every course.
+
+
+30/05/2022
+
+Given NG Mathebula
+Implementing the evaluation system with the code name Studio++, adding the drag and drop functionality and creating default components that can be reused.
+
+
+**31/05/2022**
+
+Given NG Mathebula:
+Linking Studio plus plus  with Studio feature, Adding more features to the evaluation system and styling the components within.
+
+Lindokuhle Mabena
+Doing unit testing to some components.
+
+
+
+
+
+
+**01/06/2022**
+
+Given NG Mathebula:
+
+Preparing everything for the presentation to the clients.
+
+Lindokuhle Mabena:
+
+Resolving logical errors on the studio class components.
+
+
+**02/06/2022**
+
+Given NG Mathebula:
+
+Adding style to some components and performing unit testing.
+
+Lindokuhle Mabena:
+
+Writing more tests for Studio.
+
+**03/06/2022**
+
+Given NG Mathebula:
+
+Using jest to do unit testing and then using the use navigate mock functions.
+
+Lindokuhle Mabena:
+
+No update.
+
+
+
 
 
 

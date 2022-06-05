@@ -53,10 +53,10 @@ We opened the meeting by discussing what we did well for sprint 2 and what we ha
 
 We were just working on the final touches of the project and trying to be consistent with the work that we have been doing.
 
-     **sprint retrospective**
+     **SPRINT RETROSPECTIVE**
 
-**Software Design Project**:
- Short Course system
+**Software Design Project**: Short Course system
+ 
 
 **Meeting Title**: Sprint Retrospective
 
@@ -101,7 +101,7 @@ We've become much better and quicker at solving problems and using javascript , 
 
 Unfortunately with how much other work we've had to do this week we haven't been able to do much testing and get our testing coverage to 80%. We likely won't be able to get 80% coverage before Sprint 4 closes and will need to finish it off during the week period before the final marking starts.
 
-**SPRINT4 MEETING**
+**SPRINT REVIEW**
 **Software Design Project**:
  Short Course system
 
@@ -147,19 +147,23 @@ Main meeting to showcase the sprint.
 
 Agenda
 Showcase work done on this sprint.(10 min)
+
 Allow feedback and comments  from clients.(10 min)
+
 Discuss what will happen in the next sprints.(5 min)
 
 Notes
 Given: Showcases the work done on the sprint. Highlights the things that the dev team has accomplished well and those that still need to be polished.
+
 Clients commends the team’s hard work and provides feedback on the work that has been accomplished in this sprint. They are happy with the work but pointed out a few things that could be improved, like minimizing the number of clicks to for accomplishing basic functionalities for users
 Client mentioned that there are more features to be added to the project in the second semester, and was happy that not a lot of members are leaving the team. 
 
 
-Outcomes
+**Conclusion**
 The team got more insight on what the client has in mind for the future of the project.
 
-Next meeting date and place
+Next meeting 
+date and place
 Next semester
 
 Documents to be included in the meeting report

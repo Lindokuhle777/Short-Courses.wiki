@@ -51,7 +51,7 @@ We opened the meeting by discussing what we did well for sprint 2 and what we ha
 
 **Conclusion:**
 
-We were just working on the final touches of the project and trying to be consistent with the work that we have been doing.
+We were just working on the final touches of the project and trying to be consistent with the work that we have been doing. The clients requested us to add an evaluation form and the course creator should be able to choose between the default form and their own custom form. The navigation pane and the notes panel on the learning hub should be minimizable. We must add a tab under the user profile that will store the notes.
 
 **Scrum backlog refinement**
 

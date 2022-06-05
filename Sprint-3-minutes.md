@@ -70,23 +70,37 @@ days before the marking of sprint
 
 **SCRUM BACKLOG REFINEMENT**
 
-Software Design Project : Short Course system 
-Meeting Title : scrum backlog refinement
-Group name : sdren Retupmoc 
-Venue : microsoft meetings
-Date :  14/05/2022
-Time : 19:00 
+**Software Design Project** : Short Course system 
 
-Present : 
+**Meeting Title** : scrum backlog refinement
+
+**Group name** : sdren Retupmoc 
+
+**Venue** : microsoft meetings
+
+**Date** :  14/05/2022
+
+**Time** : 19:00 
+
+**Present** : 
 .Khotsofalang Tsunyane 
+
 .Lindokuhle Mabena 
+
 .Mosis Mdlalose 
+
 .Bonginkosi Mnguni 
-.Nk.Given Mathebula 
+
+.Nk.Given Mathebula
+ 
 osinathi Chuma 
+
 .Karabo Maila 
+
 .Mandilakhe Deyi 
+
 .Faith Moraka Moruti
+
 
 Discussion:
 

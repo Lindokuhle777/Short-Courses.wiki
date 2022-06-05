@@ -92,6 +92,19 @@ Missing Members:
 none
 
 **Engagements:**
+We moved all the user stories from our backlog into sprint 4 to finish off our app completely for the last sprint.
+our user stories for this sprint are as follows
+As a course creator am I able to make an evaluation form
+
+As a  course creator am i able to use the default evaluation form
+
+As a course creator am i able to make my custom evaluation form
+
+As a course taker am i able to minimize the navigation pane
+
+As a course taker am i able to minimize the notes panel
+
+As a user am i able to find my notes under my profile
 
      **SPRINT RETROSPECTIVE**
 

@@ -100,3 +100,32 @@ We've become much better and quicker at solving problems and using javascript , 
 
 
 Unfortunately with how much other work we've had to do this week we haven't been able to do much testing and get our testing coverage to 80%. We likely won't be able to get 80% coverage before Sprint 4 closes and will need to finish it off during the week period before the final marking starts.
+
+**SPRINT4 MEETING**
+
+Date: 
+Time:
+Attendees:
+
+Meeting objective
+Main meeting to showcase the sprint.
+
+Agenda
+Showcase work done on this sprint.(10 min)
+Allow feedback and comments  from clients.(10 min)
+Discuss what will happen in the next sprints.(5 min)
+
+Notes
+Given: Showcases the work done on the sprint. Highlights the things that the dev team has accomplished well and those that still need to be polished.
+Clients commends the team’s hard work and provides feedback on the work that has been accomplished in this sprint. They are happy with the work but pointed out a few things that could be improved, like minimizing the number of clicks to for accomplishing basic functionalities for users
+Client mentioned that there are more features to be added to the project in the second semester, and was happy that not a lot of members are leaving the team. 
+
+
+Outcomes
+The team got more insight on what the client has in mind for the future of the project.
+
+Next meeting date and place
+Next semester
+
+Documents to be included in the meeting report
+

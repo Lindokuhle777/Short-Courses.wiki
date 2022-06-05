@@ -151,15 +151,23 @@ We emailed the lecture asking him to reschedule our marking and below is his res
 **Time** : 19:00
 **Present :**
 .Khotsofalang Tsunyane
+
 .Lindokuhle Mabena
 .Mosis Mdlalose
+
 .Bonginkosi Mnguni
 .Nk.Given Mathebula
+
 osinathi Chuma
+
 .Karabo Maila
+
 .Mandilakhe Deyi
+
 .Faith Moraka Moruti
+
 **Engagements:**
+
 How does the backend for the enrollment process work? Do we relate a 'enrolled' table to a
 user_id on the database or ...🤔
 [Same question goes for myCourses.

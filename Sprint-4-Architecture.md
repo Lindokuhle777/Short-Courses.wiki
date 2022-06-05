@@ -37,6 +37,7 @@ Represented in UML using activity diagrams and sequence diagrams
 <img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Sprint4%20Activity2%20Diagram.jpg">
 
 **1.3.2 Sequence Diagram:** show how components/objects in a system interact over time
+<img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Sprint4%20sequence%20Diagram.jpg">
 
 **1.4 Physical View:** is concerned with the physical distribution of the system, as well as the
 physical connections between distributed parts

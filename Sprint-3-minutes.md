@@ -171,6 +171,7 @@ osinathi Chuma
 How does the backend for the enrollment process work? Do we relate a 'enrolled' table to a
 user_id on the database or ...🤔
 [Same question goes for myCourses.
+
 Mr Database: When u enroll to a course, we add course id and user_id to enroll table, when u
 want course u enroll to , we query id and all course on enroll table
 Mr Database: Same as for enrollment,we store course id and Creator id,if u viewing it , we query
@@ -182,12 +183,14 @@ Yeah...awe😉
 Mr Database: Database side or everything?
 : For comments last time we agreed to using firestore, so I wanna add the comments UI on the
 UI I'm working on
+
 Mr Database: We have comments UI , I integrated it with Mike's work,I didn't do the back end for
 it, that's the only thing left with comments,but if u want to take over it's cool,cos I won't be
 around that much this week , so yeah u can help me with that,plz check the files on git,
 comments,it's on Mike's work, I didn't commit but Mike did
 Okay cool, remember we must remove comments from that Mike's page and add noted
 Notes***
+
 Mr Database: Yeah, yeah I'm aware of this.
 But we said we going to use like 80:20 notes: comments for that right
 

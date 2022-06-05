@@ -102,6 +102,41 @@ We've become much better and quicker at solving problems and using javascript , 
 Unfortunately with how much other work we've had to do this week we haven't been able to do much testing and get our testing coverage to 80%. We likely won't be able to get 80% coverage before Sprint 4 closes and will need to finish it off during the week period before the final marking starts.
 
 **SPRINT4 MEETING**
+**Software Design Project**:
+ Short Course system
+
+**Meeting Title**: Sprint review
+
+**Group name**: sdren Retupmoc
+
+**Venue**: microsoft meetings
+
+**Date**:  23/05/2022
+
+**Time** : 19:00 
+
+
+**Present**
+.Khotsofalang Tsunyane  
+
+.Lindokuhle Mabena 
+
+.Mosis Mdlalose 
+
+.Bonginkosi Mnguni 
+
+.Nk.Given Mathebula
+
+.osinathi Chuma
+
+.Karabo Maila 
+
+.Mandilakhe Deyi 
+
+.Faith Moraka Moruti
+
+Missing Members:
+none
 
 Date: 
 Time:

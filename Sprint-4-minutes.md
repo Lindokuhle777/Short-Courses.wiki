@@ -53,3 +53,40 @@ We opened the meeting by discussing what we did well for sprint 2 and what we ha
 
 We were just working on the final touches of the project and trying to be consistent with the work that we have been doing.
 
+     **sprint retrospective**
+
+**Software Design Project**:
+ Short Course system
+
+**Meeting Title**: Sprint Planning
+
+**Group name**: sdren Retupmoc
+
+**Venue**: microsoft meetings
+
+**Date**:  23/05/2022
+
+**Time** : 19:00 
+
+
+**Present**
+.Khotsofalang Tsunyane  
+
+.Lindokuhle Mabena 
+
+.Mosis Mdlalose 
+
+.Bonginkosi Mnguni 
+
+.Nk.Given Mathebula
+
+.osinathi Chuma
+
+.Karabo Maila 
+
+.Mandilakhe Deyi 
+
+.Faith Moraka Moruti
+
+Missing Members:
+none

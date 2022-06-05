@@ -11,9 +11,9 @@
 
 **Venue**: microsoft meetings
 
-**Date**:  23/05/2022
+**Date**:  25/05/2022
 
-**Time** : 19:00 
+**Time** : 14:30 
 
 
 **Present**
@@ -25,9 +25,9 @@
 
 .Bonginkosi Mnguni 
 
-.Nk.Given Mathebula
+.Given Mathebula
 
-.osinathi Chuma
+.Nkosinathi Chuma
 
 .Karabo Maila 
 
@@ -64,9 +64,9 @@ We were just working on the final touches of the project and trying to be consis
 
 **Venue**: microsoft meetings
 
-**Date**:  23/05/2022
+**Date**:  25/05/2022
 
-**Time** : 19:00 
+**Time** : 14:30 
 
 
 **Present**
@@ -166,9 +166,9 @@ Unfortunately with how much other work we've had to do this week we haven't been
 
 **Venue**: microsoft meetings
 
-**Date**:  23/05/2022
+**Date**:  25/05/2022
 
-**Time** : 19:00 
+**Time** : 14:30 
 
 
 **Present**
@@ -231,9 +231,9 @@ Documents to be included in the meeting report
 
 **Venue**: microsoft meetings
 
-**Date**:  23/05/2022
+**Date**:  25/05/2022
 
-**Time** : 19:00 
+**Time** : 14h30
 
 
 **Present**

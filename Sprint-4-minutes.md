@@ -258,6 +258,10 @@ Documents to be included in the meeting report
 
 Changing the app primary colour to the Wits health sciences teal and making an early release of the Learning Hub. 
 
+**Faith Moruti:** 
+No update. 
+
+
 **Lindokuhle Mabena:**
 
 Adding the class components title to the studio and changing the primary colour to match the new design. 
@@ -291,6 +295,9 @@ Writing tests for the Course UI cards.
 
 **Lindokuhle Mabena**
 No update for the day.
+
+**Faith Moruti:** 
+No update. 
 
 **27/05/2022**
 
@@ -353,6 +360,15 @@ Using jest to do unit testing and then using the use navigate mock functions.
 **Lindokuhle Mabena:**
 
 No update.
+
+**Faith Moruti:**
+Changing the style of the first panel. 
+
+**05/06/2022**
+
+**Faith Moruti**
+Update the scrum meetings docs
+
 
 
 

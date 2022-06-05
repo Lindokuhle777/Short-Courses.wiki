@@ -20,6 +20,8 @@ termination
 
 **1.2 Development View**: The development view is concerned with software administration from
 the point of view of the programmer
+<img src="https://github.com/Lindokuhle777/Short-Courses/blob/main/Docs/Sprint4%20component%20Diagram.jpg">
+
 Focuses on components: modules of classes that represent independent systems or
 subsystems with the ability to interface with the rest of the system.
 Represented in UML using component diagrams

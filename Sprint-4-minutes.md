@@ -261,6 +261,8 @@ Changing the app primary colour to the Wits health sciences teal and making an e
 **Faith Moruti:** 
 No update. 
 
+**Karabo Maila:**
+No update.
 
 **Lindokuhle Mabena:**
 
@@ -285,7 +287,15 @@ updating the class diagram since we have new user stories
 **Lindokuhle Mabena:**
 
 Redesigning the first panel of creating courses.
-   
+
+
+**Mandilake Deyi:**
+No updates.
+
+
+Karabo Maila:
+Adding user stories for the sprint.
+
 
 **26/05/2022**
 
@@ -299,13 +309,20 @@ No update for the day.
 **Faith Moruti:** 
 No update. 
 
+Karabo Maila:
+Adding tasks for the user stories
+
 **27/05/2022**
 
 **Given NG Mathebula:**
 Implementing the notes tab under the user portfolio and writing the test for this feature. Designing new note cards to be used for every course.
 
 **Khotsofalang:**
-No updates
+No updates.
+
+
+**Mandilake Deyi:**
+No updates.
 
 30/05/2022
 
@@ -316,6 +333,9 @@ Implementing the evaluation system with the code name Studio++, adding the drag 
 implementing multiple activity and state diagrams for every process in our system (Currently we don't have diagrams for every process in our system).
 
 
+**Mandilake Deyi:**
+No updates.
+
 
 **31/05/2022**
 
@@ -325,8 +345,11 @@ Linking Studio plus plus  with Studio feature, Adding more features to the evalu
 **Lindokuhle Mabena**
 Doing unit testing to some components.
 
+**Mandilake Deyi:**
+No updates.
 
-
+Karabo Maila:
+Adding user acceptance tests.
 
 
 
@@ -340,6 +363,10 @@ Preparing everything for the presentation to the clients.
 
 Resolving logical errors on the studio class components.
 
+**Mandilake Deyi:**
+No updates.
+
+
 
 **02/06/2022**
 
@@ -350,6 +377,10 @@ Adding style to some components and performing unit testing.
 **Lindokuhle Mabena:**
 
 Writing more tests for Studio.
+
+Karabo Maila:
+Updating the documentation on Wiki.
+
 
 **03/06/2022**
 
@@ -362,7 +393,16 @@ Using jest to do unit testing and then using the use navigate mock functions.
 No update.
 
 **Faith Moruti:**
-Changing the style of the first panel. 
+Changing the style of the first panel.
+
+**Mandilake Deyi:**
+More testing. 
+
+Karabo Maila:
+Updating the documentation on Wiki.
+
+
+ 
 
 **05/06/2022**
 
